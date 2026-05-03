@@ -1,0 +1,77 @@
+#***************************
+#******tuple********
+#*********************
+#[1] Tuple items are enclosed in parentheses
+#[2] you can remove the parentheses if you want
+#[3] tuple ar ordered, to use index to access items
+#[4] tuple are immutable=> you can't add or delete
+#[5] tuple items is not unique
+#[6] tuple can have different data types
+#[7]operators used in strings and lists available in tuple
+#*************************************
+my_tuple1 = ('kenza','kenza')
+my_tuple2 = 'kenza','kenza'
+
+print(my_tuple1)
+print(my_tuple2)
+
+print(type(my_tuple1))
+print(type(my_tuple2))
+
+# tuple indexing
+
+my_tuple3 =(1,2,3,4,5,6,7,8)
+
+print(my_tuple3[0])
+print(my_tuple3[-1])
+
+#tuple assign values
+
+#my_tuple4[1]='three'
+#print(my_tuple4)=> error tuple object does not support items assignment
+
+#tuple items
+
+my_tuple5= ('kenza','ameziane','menad',1,3,4,True)
+
+print(my_tuple5[1])
+print(my_tuple5[-1])
+
+# tuple with one element
+my_tuple6= ('kenza')
+
+print(type(my_tuple6))
+
+# tuple concatenation
+
+A= (1,2,3,4)
+C= (6,7)
+B = A+C
+D= A + ('A','B') +C
+print(B)
+print(D)
+
+# Methods => count()
+z = (1,1,1,3,6,7)
+print(z.count(1))
+
+# Methods => index()
+
+m = (1,2,3,4,5,7,6)
+print(f'the position of inde is : {m.index(3)}')
+
+# Tuple destruct
+k=('a','b','c')
+x,y,z = k
+print(x)
+print(y)
+print(z)
+
+k2v=('a','b','c',4,'d')
+x,y,m,_,l=k2v
+print(x)
+print(y)
+print(m)
+print(l)
+
+
